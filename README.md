@@ -106,7 +106,6 @@ I deliver **MVPs and SaaS products end to end**: frontend, backend, databases, A
 ## 💼 Experience
 
 ### 🚀 Lead AI/ML & Full-Stack Developer, Kenstin Technologies
-`04/2023 – Present`
 
 - Lead design and delivery of AI-powered products, automation systems and web platforms, from first idea to production
 - Ship LLM integrations, chatbots, and speech and language model pipelines into live products
@@ -116,7 +115,6 @@ I deliver **MVPs and SaaS products end to end**: frontend, backend, databases, A
 - Lead code reviews, mentor developers and set engineering best practices
 
 ### 💻 AI/ML & Full-Stack Developer, Aphelios Solution
-`02/2022 – 04/2023`
 
 - Built AI-enabled web applications and client dashboards, owning projects from database design to release
 - Engineered and documented REST APIs connecting AI capabilities and third-party tools
