@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6366f1,100:06b6d4&height=220&section=header&text=Rohan%20Kapadiya&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Lead%20AI%2FML%20%26%20Full-Stack%20Engineer&descSize=22&descAlignY=60" width="100%" alt="header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Building+AI-powered+products+end+to+end;LLMs+%7C+RAG+%7C+AI+Agents+%7C+Voice+AI;Next.js+%7C+FastAPI+%7C+PostgreSQL+%7C+AWS;Turning+ideas+into+shipped+MVPs+and+SaaS" alt="Typing SVG" />
-</a>
+<img src="./header.svg" width="100%" alt="Rohan Kapadiya - Lead AI/ML & Full-Stack Engineer" />
 
 <br/>
 
@@ -19,7 +15,7 @@
 
 ## 👋 About Me
 
-I'm a **Lead AI/ML and Full-Stack Engineer** with **4+ years** of hands-on experience building AI-powered products, automations and web platforms for startups and growing businesses.
+I'm a **Senior Lead AI/ML and Full-Stack Engineer** experienced in building AI-powered products, automations and web platforms for startups and growing businesses.
 
 I deliver **MVPs and SaaS products end to end**: frontend, backend, databases, APIs, cloud deployment and CI/CD. I integrate **LLMs, chatbots, speech and language models** into live products, own architecture decisions, and lead engineering teams.
 
@@ -128,31 +124,6 @@ I deliver **MVPs and SaaS products end to end**: frontend, backend, databases, A
 
 ---
 
-## 🔭 Featured Work
-
-| Project | What it is |
-|---|---|
-| 🌐 [Capvox.ai](https://capvox.ai) | AI platform, contributed through Kenstin Technologies |
-| 🚗 [DriveBridge.de](https://drivebridge.de) | Web platform combining AI capabilities with robust engineering |
-| 🛒 [E-commerce Website](https://ecommerce-beta-eight-21.vercel.app/) | Full-stack e-commerce build |
-
-> 📂 More of my code lives in my [repositories](https://github.com/rohankapadiya?tab=repositories).
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rohankapadiya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohankapadiya&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=rohankapadiya&theme=tokyonight&hide_border=true" height="170" />
-
-</div>
-
----
-
 ## 🤝 Let's Work Together
 
 I'm open to **AI and full-stack projects**: LLM apps, RAG systems, AI agents, voice AI, automation and SaaS MVPs.
@@ -160,9 +131,5 @@ I'm open to **AI and full-stack projects**: LLM apps, RAG systems, AI agents, vo
 <div align="center">
 
 📩 **[rohankapadiya29@gmail.com](mailto:rohankapadiya29@gmail.com)** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/rohankapadiya)**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:6366f1,100:0f172a&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
