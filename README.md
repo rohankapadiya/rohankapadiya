@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Rohan Kapadiya - Lead AI/ML & Full-Stack Engineer" />
+<img src="./header.svg" width="100%" alt="Rohan Kapadiya - AI/ML & Full-Stack Engineer" />
 
 <br/>
 
@@ -15,12 +15,12 @@
 
 ## 👋 About Me
 
-I'm a **Senior Lead AI/ML and Full-Stack Engineer** experienced in building AI-powered products, automations and web platforms for startups and growing businesses.
+I'm a **AI/ML and Full-Stack Engineer** experienced in building AI-powered products, automations and web platforms for startups and growing businesses.
 
 I deliver **MVPs and SaaS products end to end**: frontend, backend, databases, APIs, cloud deployment and CI/CD. I integrate **LLMs, chatbots, speech and language models** into live products, own architecture decisions, and lead engineering teams.
 
 ```text
-🚀 Role        →  Lead AI/ML & Full-Stack Developer @ Kenstin Technologies
+🚀 Role        →  AI/ML & Full-Stack Developer @ Kenstin Technologies
 🌍 Based in    →  Surat, India  (studied in Toronto, Canada 🇨🇦)
 🧠 Focus       →  LLM apps · RAG · AI agents · Voice AI · Automation
 ⚡ Delivery    →  Idea → Scope → MVP → Production
@@ -105,7 +105,7 @@ I deliver **MVPs and SaaS products end to end**: frontend, backend, databases, A
 
 ## 💼 Experience
 
-### 🚀 Lead AI/ML & Full-Stack Developer, Kenstin Technologies
+### 🚀 AI/ML & Full-Stack Developer, Kenstin Technologies
 
 - Lead design and delivery of AI-powered products, automation systems and web platforms, from first idea to production
 - Ship LLM integrations, chatbots, and speech and language model pipelines into live products
